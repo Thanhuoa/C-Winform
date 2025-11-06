@@ -1,0 +1,11 @@
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\bin\Debug\Bai1_ss2.exe.config
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\bin\Debug\Bai1_ss2.exe
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\bin\Debug\Bai1_ss2.pdb
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\obj\Debug\Bai1_ss2.csproj.AssemblyReference.cache
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\obj\Debug\Bai1_ss2.Form1.resources
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\obj\Debug\Bai1_ss2.Properties.Resources.resources
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\obj\Debug\Bai1_ss2.csproj.GenerateResource.cache
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\obj\Debug\Bai1_ss2.csproj.CoreCompileInputs.cache
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\obj\Debug\Bai1_ss2.exe
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\obj\Debug\Bai1_ss2.pdb
+D:\Thanh's file\T01\Lap_trinh_may_tinh\Bài tập\Baitaps2\Bai1_ss2\Bai1_ss2\obj\Debug\Bai1_ss2.exe.config
